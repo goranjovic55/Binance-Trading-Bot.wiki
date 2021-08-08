@@ -6,3 +6,4 @@ INTERNAL FEATURES:
 - dynamic settings adjusting
 - timedifference context switching
 - market support and resistance
+- holding time dynamics
