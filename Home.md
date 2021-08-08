@@ -5,3 +5,4 @@ Wiki will probably be a mess now but i will try my best to explain how things in
 INTERNAL FEATURES:
 - dynamic settings adjusting
 - timedifference context switching
+- market support and resistance
