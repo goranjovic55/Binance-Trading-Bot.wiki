@@ -9,3 +9,5 @@ this was implemented to give bot more "space" on winning streaks and to lower ex
 
 also you can change that % to have desynced modulation settings have UP/DOWN by default at 10% but you can have one at 20% 
 other at 5% if you like so it will change how bot "behaves" drastically 
+
+TIMEDIFFERENCE and STOPLOSS are limited to min and max values by multiplying with dynamic min max to avoid unwanted behaviour 
